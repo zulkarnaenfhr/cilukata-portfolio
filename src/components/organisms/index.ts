@@ -1,0 +1,9 @@
+export { Navbar } from './Navbar/Navbar';
+export { HeroSection } from './HeroSection/HeroSection';
+export { MissionSection } from './MissionSection/MissionSection';
+export { LanguagesSection } from './LanguagesSection/LanguagesSection';
+export { FeaturesSection } from './FeaturesSection/FeaturesSection';
+export { ArchitectureSection } from './ArchitectureSection/ArchitectureSection';
+export { RoadmapSection } from './RoadmapSection/RoadmapSection';
+export { CtaSection } from './CtaSection/CtaSection';
+export { Footer } from './Footer/Footer';
